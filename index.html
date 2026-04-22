@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мой Бюджет</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <a class="brand brandLink" href="#/dashboard" aria-label="Перейти на дашборд">
+          <div class="logo">💸</div>
+          <div class="brandText">
+            <div class="brandTitle">Мой Бюджет</div>
+            <div class="brandSub">учёт доходов и расходов</div>
+          </div>
+        </a>
+
+        <nav class="nav" aria-label="Навигация">
+          <a class="navLink" href="#/dashboard" data-nav="dashboard">Дашборд</a>
+          <a class="navLink" href="#/add" data-nav="add">Добавить</a>
+          <a class="navLink" href="#/history" data-nav="history">История</a>
+          <a class="navLink" href="#/profile" data-nav="profile">Профиль</a>
+          <a class="navLink navLinkMuted" href="#/login" data-nav="login">Вход</a>
+          <button class="navLink navLinkMuted btnLink" type="button" id="logoutBtn">Выйти</button>
+          <button class="navLink navLinkMuted btnLink" type="button" id="themeToggleBtn">Тема</button>
+        </nav>
+      </header>
+
+      <main class="content">
+        <!-- Login/Register -->
+        <section class="view" data-view="login">
+          <div class="grid2">
+            <div class="card">
+              <h2>Вход</h2>
+              <p class="muted">Войдите, чтобы данные сохранялись индивидуально.</p>
+              <form id="loginForm" class="form">
+                <label>
+                  Логин
+                  <input id="loginUsername" type="text" autocomplete="username" required />
+                </label>
+                <label>
+                  Пароль
+                  <input id="loginPassword" type="password" autocomplete="current-password" required />
+                </label>
+                <button class="btn btnPrimary" type="submit">Войти</button>
+                <div id="loginError" class="error" role="alert" aria-live="polite"></div>
+              </form>
+            </div>
+
+            <div class="card cardAlt">
+              <h2>Регистрация</h2>
+              <p class="muted">Создайте аккаунт и начните учёт.</p>
+              <form id="registerForm" class="form">
+                <label>
+                  Логин
+                  <input id="registerUsername" type="text" autocomplete="username" required />
+                </label>
+                <label>
+                  Пароль
+                  <input id="registerPassword" type="password" autocomplete="new-password" required minlength="4" />
+                </label>
+                <label>
+                  Повторите пароль
+                  <input id="registerPassword2" type="password" autocomplete="new-password" required minlength="4" />
+                </label>
+                <button class="btn btnPrimary" type="submit">Создать аккаунт</button>
+                <div id="registerError" class="error" role="alert" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+
+          <div class="card cardHint">
+            <h3>Синхронизация</h3>
+            <p class="muted">
+              Данные всегда хранятся локально в <code>LocalStorage</code>. Для синхронизации между устройствами запустите
+              backend (см. README), а затем укажите URL в разделе <a href="#/profile">Профиль</a>.
+            </p>
+          </div>
+        </section>
+
+        <!-- Dashboard -->
+        <section class="view" data-view="dashboard">
+          <div class="gridCards">
+            <div class="card">
+              <div class="cardHeaderRow">
+                <h2 class="noMargin">Баланс</h2>
+                <label class="inlineLabel">
+                  Период
+                  <select id="balanceScope" aria-label="Период для баланса">
+                    <option value="month">Текущий месяц</option>
+                    <option value="year">Текущий год</option>
+                    <option value="all">Всё время</option>
+                  </select>
+                </label>
+              </div>
+              <div class="muted small" id="balancePeriodHint"></div>
+              <div class="balance" id="balanceTotal">0</div>
+              <div class="statsRow">
+                <div class="stat">
+                  <div class="statLabel">Доходы</div>
+                  <div class="statValue statIncome" id="incomeTotal">0</div>
+                </div>
+                <div class="stat">
+                  <div class="statLabel">Расходы</div>
+                  <div class="statValue statExpense" id="expenseTotal">0</div>
+                </div>
+              </div>
+              <div class="budgetBlock">
+                <div class="budgetBar">
+                  <div id="budgetProgressFill"></div>
+                </div>
+                <div class="muted small" id="budgetHint"></div>
+                <div class="error" id="budgetWarn"></div>
+                <div class="budgetControls">
+                  <input id="budgetLimitInput" type="number" min="0" step="0.01" placeholder="Лимит расходов" />
+                  <button class="btn btnGhost" type="button" id="saveBudgetLimitBtn">Сохранить лимит</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="cardHeaderRow">
+                <h2 class="noMargin">График по месяцам</h2>
+                <div class="inlineControls">
+                  <label class="inlineLabel">
+                    Период
+                    <select id="chartRange">
+                      <option value="6">6 месяцев</option>
+                      <option value="12" selected>12 месяцев</option>
+                      <option value="24">24 месяца</option>
+                      <option value="all">Все</option>
+                    </select>
+                  </label>
+                </div>
+              </div>
+              <div class="chartWrap">
+                <canvas id="chart"></canvas>
+              </div>
+              <div class="muted small" id="chartHint"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="cardHeaderRow">
+              <h2 class="noMargin">Последние операции</h2>
+              <a class="btn btnGhost" href="#/history">Открыть историю</a>
+            </div>
+            <div id="recentRows" class="historyCards" aria-label="Последние операции"></div>
+            <div id="recentEmpty" class="empty">Пока нет записей.</div>
+          </div>
+
+          <div class="grid2">
+            <div class="card">
+              <h2>Расходы по категориям</h2>
+              <div class="chartWrap chartWrapSmall">
+                <canvas id="categoryPieChart"></canvas>
+              </div>
+            </div>
+            <div class="card">
+              <h2>Сравнение с прошлым месяцем</h2>
+              <div class="chartWrap chartWrapSmall">
+                <canvas id="compareChart"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2>Аналитика</h2>
+            <div id="insightsList" class="insightsList"></div>
+            <div id="achievementsList" class="insightsList"></div>
+          </div>
+        </section>
+
+        <!-- Add -->
+        <section class="view" data-view="add">
+          <div class="grid2">
+            <div class="card">
+              <h2>Добавить запись</h2>
+              <form id="entryForm" class="form">
+                <label>
+                  Тип
+                  <select id="entryType" required>
+                    <option value="income">Доход</option>
+                    <option value="expense">Расход</option>
+                  </select>
+                </label>
+
+                <label>
+                  Название операции
+                  <input id="entryTitle" type="text" placeholder="Например: Продукты" required />
+                </label>
+
+                <div>
+                  <div class="muted small">Быстрые шаблоны</div>
+                  <div id="entryTemplates" class="quickPeriods"></div>
+                </div>
+
+                <label>
+                  Сумма
+                  <input id="entryAmount" type="number" inputmode="decimal" min="0.01" step="0.01" required />
+                </label>
+
+                <label>
+                  Категория
+                  <select id="entryCategory" required></select>
+                </label>
+
+                <label>
+                  Дата
+                  <input id="entryDate" type="date" required />
+                </label>
+
+                <label class="inlineLabel inlineCheck">
+                  <input id="entryRecurring" type="checkbox" />
+                  Повторять ежемесячно
+                </label>
+
+                <button class="btn btnPrimary" type="submit">Сохранить</button>
+                <div id="entrySmartHint" class="muted small"></div>
+                <div id="entryError" class="error" role="alert" aria-live="polite"></div>
+              </form>
+            </div>
+
+            <div class="card cardAlt">
+              <h2>Категории</h2>
+              <p class="muted">Добавляйте/редактируйте категории в профиле.</p>
+              <div class="categoryChips" id="categoryChips"></div>
+              <a class="btn btnGhost" href="#/profile">Управлять категориями</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- History -->
+        <section class="view" data-view="history">
+          <div class="card">
+            <h2>История</h2>
+            <div class="quickPeriods" id="quickPeriods">
+              <button class="btn btnGhost quickPeriodBtn" type="button" data-range="7d">7 дней</button>
+              <button class="btn btnGhost quickPeriodBtn" type="button" data-range="30d">30 дней</button>
+              <button class="btn btnGhost quickPeriodBtn" type="button" data-range="month">Месяц</button>
+              <button class="btn btnGhost quickPeriodBtn" type="button" data-range="year">Год</button>
+              <button class="btn btnGhost quickPeriodBtn" type="button" data-range="all">Все</button>
+            </div>
+            <div class="filters">
+              <div class="filter">
+                <label>
+                  С
+                  <input id="filterFrom" type="date" />
+                </label>
+              </div>
+              <div class="filter">
+                <label>
+                  По
+                  <input id="filterTo" type="date" />
+                </label>
+              </div>
+              <div class="filter">
+                <label>
+                  Поиск
+                  <input id="filterSearch" type="text" placeholder="Название или категория" />
+                </label>
+              </div>
+              <div class="filter">
+                <label>
+                  Категория
+                  <select id="filterCategory">
+                    <option value="all">Все</option>
+                  </select>
+                </label>
+              </div>
+              <div class="filter">
+                <label>
+                  Сортировка
+                  <select id="filterSort">
+                    <option value="date_desc">Сначала новые</option>
+                    <option value="date_asc">Сначала старые</option>
+                    <option value="amount_desc">Сумма по убыванию</option>
+                    <option value="amount_asc">Сумма по возрастанию</option>
+                  </select>
+                </label>
+              </div>
+              <div class="filter filterBtn">
+                <button class="btn btnPrimary" id="applyFilters" type="button">Применить</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div id="historyCards" class="historyCards" aria-label="История операций"></div>
+              <div id="historyEmpty" class="empty">Нет записей по заданным фильтрам.</div>
+          </div>
+        </section>
+
+        <!-- Profile -->
+        <section class="view" data-view="profile">
+          <div class="grid2">
+            <div class="card">
+              <h2>Профиль</h2>
+              <div class="profileRow">
+                <div class="profileLabel">Пользователь</div>
+                <div class="profileValue" id="profileUsername">—</div>
+              </div>
+              <div class="profileRow">
+                <div class="profileLabel">Валюта</div>
+                <div class="profileValue">
+                  <select id="profileCurrency"></select>
+                </div>
+              </div>
+
+              <h3 class="sectionTitle">Синхронизация</h3>
+              <label>
+                URL backend
+                <input id="syncServerUrl" type="url" placeholder="http://localhost:3000" />
+              </label>
+              <label class="inlineLabel">
+                <input id="autoSyncOnLogin" type="checkbox" />
+                Автосинхронизация при входе
+              </label>
+              <div class="btnRow">
+                <button class="btn btnPrimary" type="button" id="syncDownBtn">Загрузить с сервера</button>
+                <button class="btn btnGhost" type="button" id="syncUpBtn">Отправить на сервер</button>
+              </div>
+              <div id="syncMessage" class="muted small" role="status" aria-live="polite"></div>
+
+              <div class="dangerZone">
+                <h3 class="sectionTitle">Данные</h3>
+                <button class="btn btnDanger" type="button" id="clearLocalBtn">Очистить LocalStorage</button>
+                <div class="muted small">Удаление не влияет на данные на сервере (если вы его используете).</div>
+              </div>
+
+              <button class="btn btnLink" type="button" id="logoutBtn2">Выйти</button>
+            </div>
+
+            <div class="card cardAlt">
+              <h2>Категории</h2>
+              <p class="muted">Категории доступны в форме добавления.</p>
+              <div class="categoryAdd">
+                <input id="newCategoryInput" type="text" placeholder="Например: Подарки" />
+                <button class="btn btnPrimary" type="button" id="addCategoryBtn">Добавить</button>
+              </div>
+              <div class="categoryList" id="categoryList"></div>
+
+              <h3 class="sectionTitle">Лимиты по категориям</h3>
+              <div class="categoryAdd">
+                <select id="categoryLimitCategory"></select>
+                <input id="categoryLimitInput" type="number" min="0" step="0.01" placeholder="Лимит в месяц" />
+                <button class="btn btnPrimary" type="button" id="saveCategoryLimitBtn">Сохранить</button>
+              </div>
+              <div class="categoryList" id="categoryLimitList"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
+

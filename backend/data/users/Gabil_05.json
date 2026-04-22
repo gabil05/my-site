@@ -1,0 +1,865 @@
+{
+  "passwordHash": "$2a$10$m8wnEmr9qME/ObasL1aiOOyRSqoTckUMMXDd.EB72O3nRAwpA2WoS",
+  "entries": [
+    {
+      "id": "725ffdaa-03cf-41b9-a0c7-ff752db2e2d3",
+      "type": "income",
+      "amount": 1250,
+      "category": "Работа",
+      "date": "2026-01-30T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:51:39.468Z"
+    },
+    {
+      "id": "46a5582f-5572-4e3e-b025-a60b34174c46",
+      "type": "expense",
+      "amount": 43,
+      "category": "Транспорт",
+      "date": "2026-01-27T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:24:45.966Z"
+    },
+    {
+      "id": "9e6d813e-b8e0-4c2f-b8f7-0946522f60a7",
+      "type": "expense",
+      "amount": 43,
+      "category": "Транспорт",
+      "date": "2026-01-27T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:24:40.032Z"
+    },
+    {
+      "id": "69ff2ac0-833b-4373-a321-9747e832b87f",
+      "type": "expense",
+      "amount": 455,
+      "category": "Еда",
+      "date": "2026-01-27T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:24:34.983Z"
+    },
+    {
+      "id": "5e225a1a-b1c0-42b9-9540-251e327d3744",
+      "type": "expense",
+      "amount": 340,
+      "category": "Транспорт",
+      "date": "2026-01-26T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:24:27.266Z"
+    },
+    {
+      "id": "dfa5964d-1c39-4bac-b7a5-2347ed34b44e",
+      "type": "expense",
+      "amount": 293,
+      "category": "Еда",
+      "date": "2026-01-26T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:24:20.803Z"
+    },
+    {
+      "id": "d49be733-e181-4178-8e9b-4e7ec568888d",
+      "type": "expense",
+      "amount": 2021,
+      "category": "Wildberries",
+      "date": "2026-01-26T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:24:15.101Z"
+    },
+    {
+      "id": "3234aa85-7b30-428b-a1f5-f4201f547e73",
+      "type": "expense",
+      "amount": 2212,
+      "category": "Wildberries",
+      "date": "2026-01-25T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:24:05.915Z"
+    },
+    {
+      "id": "af75e044-7763-4ae7-a9dc-89d401283bf2",
+      "type": "expense",
+      "amount": 343,
+      "category": "Покупки",
+      "date": "2026-01-25T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:23:58.016Z"
+    },
+    {
+      "id": "fe773181-91b3-4727-b5d6-566953165658",
+      "type": "expense",
+      "amount": 665,
+      "category": "Еда",
+      "date": "2026-01-25T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:23:52.516Z"
+    },
+    {
+      "id": "01f92cb1-ba9a-4e37-a2fe-865ef283534e",
+      "type": "expense",
+      "amount": 43,
+      "category": "Транспорт",
+      "date": "2026-01-25T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:23:47.199Z"
+    },
+    {
+      "id": "33753c14-e074-4d2a-8b80-99fbbb39db90",
+      "type": "income",
+      "amount": 2550,
+      "category": "Работа",
+      "date": "2026-01-25T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:51:29.587Z"
+    },
+    {
+      "id": "d8035d46-a394-4b5d-ab1c-efb051e2fb60",
+      "type": "expense",
+      "amount": 450,
+      "category": "Транспорт",
+      "date": "2026-01-24T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:23:39.900Z"
+    },
+    {
+      "id": "e35a39e0-2898-4b7c-b939-d5de526b3920",
+      "type": "expense",
+      "amount": 5000,
+      "category": "Образование",
+      "date": "2026-01-24T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:23:28.733Z"
+    },
+    {
+      "id": "c73fae66-feaf-41dc-89d2-8395221dd1c2",
+      "type": "expense",
+      "amount": 500,
+      "category": "Такси",
+      "date": "2026-01-23T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:23:20.700Z"
+    },
+    {
+      "id": "763204f0-30e4-4098-8244-c782a4d87bfa",
+      "type": "expense",
+      "amount": 300,
+      "category": "Еда",
+      "date": "2026-01-22T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:23:10.917Z"
+    },
+    {
+      "id": "06793096-e308-4f8e-b791-6bd0f81b739f",
+      "type": "expense",
+      "amount": 323,
+      "category": "Такси",
+      "date": "2026-01-22T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:23:06.584Z"
+    },
+    {
+      "id": "65600373-41bf-48ff-bb35-2869b9390823",
+      "type": "expense",
+      "amount": 3000,
+      "category": "Еда",
+      "date": "2026-01-21T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:22:56.935Z"
+    },
+    {
+      "id": "cf774707-f817-4f49-9c9c-5e4db1f064ff",
+      "type": "expense",
+      "amount": 400,
+      "category": "Жильё",
+      "date": "2026-01-21T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:22:52.200Z"
+    },
+    {
+      "id": "9bcc6f60-0ced-4c5f-9ef6-aa566a43d4b5",
+      "type": "income",
+      "amount": 2600,
+      "category": "Работа",
+      "date": "2026-01-21T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:51:21.468Z"
+    },
+    {
+      "id": "0312e8ee-8925-4960-b128-85e612e89a67",
+      "type": "expense",
+      "amount": 600,
+      "category": "Покупки",
+      "date": "2026-01-20T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:22:42.301Z"
+    },
+    {
+      "id": "89f7a60f-992c-427b-a128-d21e41db512f",
+      "type": "income",
+      "amount": 1500,
+      "category": "Работа",
+      "date": "2026-01-19T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:51:09.802Z"
+    },
+    {
+      "id": "048c24ae-a160-486c-8990-303bdb854601",
+      "type": "income",
+      "amount": 1500,
+      "category": "Работа",
+      "date": "2026-01-19T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:50:55.869Z"
+    },
+    {
+      "id": "03521f0c-816e-46c3-a79a-3bcb0f7a3add",
+      "type": "expense",
+      "amount": 1000,
+      "category": "Другое",
+      "date": "2026-01-18T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:22:33.734Z"
+    },
+    {
+      "id": "a41b49f5-0b48-4cbb-9bdc-c41a746435df",
+      "type": "income",
+      "amount": 3300,
+      "category": "Работа",
+      "date": "2026-01-18T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:50:46.151Z"
+    },
+    {
+      "id": "1837cfb6-8fa3-4a27-bd75-1e7a189bf96e",
+      "type": "expense",
+      "amount": 89,
+      "category": "Транспорт",
+      "date": "2026-01-17T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:22:23.833Z"
+    },
+    {
+      "id": "9b1fc275-8465-4e93-b302-e411330de729",
+      "type": "expense",
+      "amount": 395,
+      "category": "Еда",
+      "date": "2026-01-17T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:22:08.757Z"
+    },
+    {
+      "id": "f799f1c2-07a0-4428-ae7d-0a6b4657942d",
+      "type": "expense",
+      "amount": 150,
+      "category": "Транспорт",
+      "date": "2026-01-16T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:00:29.982Z"
+    },
+    {
+      "id": "6c932815-d813-42ae-8a07-c3f24102ecfc",
+      "type": "expense",
+      "amount": 1537,
+      "category": "Покупки",
+      "date": "2026-01-16T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:00:20.547Z"
+    },
+    {
+      "id": "d0e6d528-21bd-479b-a158-7f97691bb348",
+      "type": "income",
+      "amount": 1400,
+      "category": "Работа",
+      "date": "2026-01-16T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:50:33.752Z"
+    },
+    {
+      "id": "d4831d97-6f82-43e9-aa77-87b389e9a1b2",
+      "type": "expense",
+      "amount": 220,
+      "category": "Еда",
+      "date": "2026-01-15T12:00:00.000Z",
+      "createdAt": "2026-04-03T20:00:03.565Z"
+    },
+    {
+      "id": "877d17a9-80b2-48bd-8e33-27cc4389e35b",
+      "type": "income",
+      "amount": 4000,
+      "category": "Работа",
+      "date": "2026-01-14T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:50:23.117Z"
+    },
+    {
+      "id": "62f6e4ee-0119-4478-84b2-15d08fba0142",
+      "type": "expense",
+      "amount": 369,
+      "category": "Такси",
+      "date": "2026-01-13T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:59:48.764Z"
+    },
+    {
+      "id": "f3271b6e-f3a4-4235-9340-eda9c47b3fd4",
+      "type": "expense",
+      "amount": 400,
+      "category": "Еда",
+      "date": "2026-01-13T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:59:35.800Z"
+    },
+    {
+      "id": "34a04c30-194d-4435-851f-bcea7e6899f1",
+      "type": "expense",
+      "amount": 150,
+      "category": "Транспорт",
+      "date": "2026-01-13T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:59:30.331Z"
+    },
+    {
+      "id": "67cf81d0-c6f6-45c0-ab06-064113bcbcd6",
+      "type": "expense",
+      "amount": 260,
+      "category": "Транспорт",
+      "date": "2026-01-13T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:59:20.098Z"
+    },
+    {
+      "id": "98250a35-fcc8-467b-ac4c-abab0314f540",
+      "type": "income",
+      "amount": 2900,
+      "category": "Работа",
+      "date": "2026-01-13T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:50:14.119Z"
+    },
+    {
+      "id": "3b618945-d566-4393-a70d-b9d104fbabf9",
+      "type": "expense",
+      "amount": 150,
+      "category": "Транспорт",
+      "date": "2026-01-11T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:59:05.464Z"
+    },
+    {
+      "id": "d676992e-4973-4020-b754-a7bfff0ce7ef",
+      "type": "expense",
+      "amount": 600,
+      "category": "Еда",
+      "date": "2026-01-10T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:58:46.315Z"
+    },
+    {
+      "id": "36608c4b-4804-4524-9d35-81ab18e7bf8e",
+      "type": "expense",
+      "amount": 1154,
+      "category": "Еда",
+      "date": "2026-01-10T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:58:32.265Z"
+    },
+    {
+      "id": "dd890eeb-f496-487d-8242-40dac7d98299",
+      "type": "income",
+      "amount": 4200,
+      "category": "Работа",
+      "date": "2026-01-09T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:50:04.500Z"
+    },
+    {
+      "id": "568a2e05-b44f-4e29-be27-6bdd20fcfd51",
+      "type": "expense",
+      "amount": 483,
+      "category": "Еда",
+      "date": "2026-01-08T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:58:14.349Z"
+    },
+    {
+      "id": "5a7cf796-a291-4fcf-b023-92278c462ca0",
+      "type": "expense",
+      "amount": 376,
+      "category": "Такси",
+      "date": "2026-01-08T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:58:09.915Z"
+    },
+    {
+      "id": "b8921be6-6bc7-40ba-9bf7-61d806185135",
+      "type": "expense",
+      "amount": 243,
+      "category": "Еда",
+      "date": "2026-01-08T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:57:59.715Z"
+    },
+    {
+      "id": "6d70ba05-488f-4bd1-b7bb-28bebdb3e706",
+      "type": "expense",
+      "amount": 491,
+      "category": "Еда",
+      "date": "2026-01-08T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:57:54.164Z"
+    },
+    {
+      "id": "77e08a99-60e1-4e47-8768-86f997988e81",
+      "type": "expense",
+      "amount": 405,
+      "category": "Еда",
+      "date": "2026-01-07T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:57:44.715Z"
+    },
+    {
+      "id": "a80230c2-8ab6-41da-a368-05acd918770f",
+      "type": "expense",
+      "amount": 249,
+      "category": "Еда",
+      "date": "2026-01-07T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:57:41.148Z"
+    },
+    {
+      "id": "f727fcfa-9047-4e03-8ece-1d321294a0f0",
+      "type": "income",
+      "amount": 3800,
+      "category": "Работа",
+      "date": "2026-01-07T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:49:53.668Z"
+    },
+    {
+      "id": "b91102a9-72f7-4bf0-acfd-8c4b737f788d",
+      "type": "expense",
+      "amount": 363,
+      "category": "Такси",
+      "date": "2026-01-06T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:57:31.948Z"
+    },
+    {
+      "id": "58dc753a-a4fe-4beb-9325-d5237e10b522",
+      "type": "expense",
+      "amount": 189,
+      "category": "Еда",
+      "date": "2026-01-06T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:57:16.348Z"
+    },
+    {
+      "id": "e5f35ef8-750c-4c5d-a6c8-c5750d247f22",
+      "type": "expense",
+      "amount": 418,
+      "category": "Такси",
+      "date": "2026-01-06T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:57:04.998Z"
+    },
+    {
+      "id": "952a5646-c989-4cb9-b2e7-0f2af7e930a6",
+      "type": "expense",
+      "amount": 650,
+      "category": "Такси",
+      "date": "2026-01-05T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:56:42.431Z"
+    },
+    {
+      "id": "76967519-1f59-41fd-bf05-7b0cb7db852c",
+      "type": "expense",
+      "amount": 600,
+      "category": "Еда",
+      "date": "2026-01-05T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:56:32.915Z"
+    },
+    {
+      "id": "89aa650c-6f51-426b-8580-4f484f29d7ab",
+      "type": "income",
+      "amount": 4500,
+      "category": "Работа",
+      "date": "2026-01-05T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:49:31.251Z"
+    },
+    {
+      "id": "5c8a2547-9707-48dd-81af-e95fa0d797df",
+      "type": "income",
+      "amount": 4000,
+      "category": "Работа",
+      "date": "2026-01-05T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:49:21.434Z"
+    },
+    {
+      "id": "bb551b1c-b32e-4302-b3d9-b1bbd7e5e8d0",
+      "type": "expense",
+      "amount": 600,
+      "category": "Такси",
+      "date": "2026-01-04T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:56:23.598Z"
+    },
+    {
+      "id": "149ca483-948e-4bd9-977d-db5976edfd3d",
+      "type": "expense",
+      "amount": 170,
+      "category": "Другое",
+      "date": "2026-01-04T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:56:08.798Z"
+    },
+    {
+      "id": "d3b005ac-46b4-43f7-9042-3a68f6124b15",
+      "type": "expense",
+      "amount": 259,
+      "category": "Еда",
+      "date": "2026-01-04T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:55:58.814Z"
+    },
+    {
+      "id": "2b820909-6c1b-4713-b3f5-6c0b440be2b7",
+      "type": "income",
+      "amount": 4650,
+      "category": "Работа",
+      "date": "2026-01-04T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:49:11.654Z"
+    },
+    {
+      "id": "7aba3f8c-0900-4224-8ef3-694e1705ccc3",
+      "type": "expense",
+      "amount": 245,
+      "category": "Еда",
+      "date": "2026-01-03T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:55:44.164Z"
+    },
+    {
+      "id": "ff5e613a-12ea-4c3f-ad57-3f79e84c542f",
+      "type": "expense",
+      "amount": 1500,
+      "category": "Развлечения",
+      "date": "2026-01-03T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:55:32.248Z"
+    },
+    {
+      "id": "42241faf-8501-430b-872b-edbb271e8b0f",
+      "type": "income",
+      "amount": 1650,
+      "category": "Работа",
+      "date": "2026-01-03T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:48:03.437Z"
+    },
+    {
+      "id": "fc855e3a-8412-40ce-a8db-31065a2acf01",
+      "type": "expense",
+      "amount": 83,
+      "category": "Транспорт",
+      "date": "2026-01-02T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:55:18.149Z"
+    },
+    {
+      "id": "e022c0ca-156e-405c-a07d-54c9ec4db5e9",
+      "type": "expense",
+      "amount": 400,
+      "category": "Wildberries",
+      "date": "2026-01-02T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:55:09.384Z"
+    },
+    {
+      "id": "48187e89-8526-488b-8625-807cbe1a52a1",
+      "type": "expense",
+      "amount": 2127,
+      "category": "Такси",
+      "date": "2025-12-31T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:45:13.735Z"
+    },
+    {
+      "id": "210bafc8-12e7-4972-ad7d-ccaa3408cef6",
+      "type": "income",
+      "amount": 2000,
+      "category": "Работа",
+      "date": "2025-12-31T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:42:11.101Z"
+    },
+    {
+      "id": "06fa959c-65a0-4d01-82f9-aaa7880a5bf5",
+      "type": "income",
+      "amount": 4500,
+      "category": "Работа",
+      "date": "2025-12-28T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:42:00.186Z"
+    },
+    {
+      "id": "25b23f35-355b-40b8-a59c-7fa2026e93a9",
+      "type": "expense",
+      "amount": 673,
+      "category": "Здоровье",
+      "date": "2025-12-27T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:45:36.068Z"
+    },
+    {
+      "id": "674bc349-1616-41db-bab6-09a475d02663",
+      "type": "expense",
+      "amount": 3000,
+      "category": "Еда",
+      "date": "2025-12-26T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:44:17.503Z"
+    },
+    {
+      "id": "cfaa55f6-0117-4bf8-9776-88f999badeb6",
+      "type": "expense",
+      "amount": 2000,
+      "category": "Транспорт",
+      "date": "2025-12-24T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:46:59.170Z"
+    },
+    {
+      "id": "feea9d63-2737-408d-984f-6e8aed5af942",
+      "type": "income",
+      "amount": 3350,
+      "category": "Работа",
+      "date": "2025-12-24T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:41:41.887Z"
+    },
+    {
+      "id": "337543f9-ea30-401e-8dcb-579e1eb7a19b",
+      "type": "expense",
+      "amount": 2800,
+      "category": "Еда",
+      "date": "2025-12-23T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:45:24.369Z"
+    },
+    {
+      "id": "d78fe839-d216-46a8-bfbf-a4d86a6848a4",
+      "type": "expense",
+      "amount": 4000,
+      "category": "Покупки",
+      "date": "2025-12-23T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:44:58.468Z"
+    },
+    {
+      "id": "a9dc7880-96e0-44f9-9cbf-a08fdf28a45d",
+      "type": "expense",
+      "amount": 400,
+      "category": "Другое",
+      "date": "2025-12-23T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:44:47.120Z"
+    },
+    {
+      "id": "1e42a320-7da1-4dd6-8c56-965c0b6266ec",
+      "type": "expense",
+      "amount": 400,
+      "category": "Другое",
+      "date": "2025-12-23T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:44:36.335Z"
+    },
+    {
+      "id": "79be5fb4-8479-494b-9a77-d07043fac1bc",
+      "type": "expense",
+      "amount": 670,
+      "category": "Развлечения",
+      "date": "2025-12-23T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:44:28.152Z"
+    },
+    {
+      "id": "dd484002-1d28-4f30-9249-98b46309c639",
+      "type": "income",
+      "amount": 3600,
+      "category": "Работа",
+      "date": "2025-12-21T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:41:24.418Z"
+    },
+    {
+      "id": "dc7510e3-de0d-44d1-8d98-2eb012dc5b7e",
+      "type": "expense",
+      "amount": 398,
+      "category": "Еда",
+      "date": "2025-12-20T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:43:54.069Z"
+    },
+    {
+      "id": "6da56b7c-86ab-430c-a468-8fd4be467179",
+      "type": "expense",
+      "amount": 140,
+      "category": "Транспорт",
+      "date": "2025-12-20T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:43:43.351Z"
+    },
+    {
+      "id": "7aa8e88c-5284-40ca-9120-69494e313293",
+      "type": "income",
+      "amount": 2400,
+      "category": "Работа",
+      "date": "2025-12-20T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:41:10.836Z"
+    },
+    {
+      "id": "04ad0f65-25f6-424c-be42-4b402819f583",
+      "type": "income",
+      "amount": 850,
+      "category": "Работа",
+      "date": "2025-12-18T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:40:51.902Z"
+    },
+    {
+      "id": "32efeed9-a588-4487-9bde-1b2fa54394b8",
+      "type": "expense",
+      "amount": 5000,
+      "category": "Образование",
+      "date": "2025-12-15T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:44:07.637Z"
+    },
+    {
+      "id": "8ce19f3e-da99-4698-b57b-40a3864cb5a9",
+      "type": "expense",
+      "amount": 150,
+      "category": "Транспорт",
+      "date": "2025-12-14T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:43:35.918Z"
+    },
+    {
+      "id": "96d9274f-05f0-4fba-b67d-597d3aece5cf",
+      "type": "expense",
+      "amount": 3000,
+      "category": "Еда",
+      "date": "2025-12-14T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:43:20.235Z"
+    },
+    {
+      "id": "56a9fa7a-dce7-4eaf-8e54-ed699bc17d74",
+      "type": "income",
+      "amount": 3600,
+      "category": "Работа",
+      "date": "2025-12-14T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:40:36.135Z"
+    },
+    {
+      "id": "e25e2827-6ebf-4c25-9e82-83018b64024c",
+      "type": "income",
+      "amount": 3200,
+      "category": "Работа",
+      "date": "2025-12-12T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:40:14.303Z"
+    },
+    {
+      "id": "00a82145-fe4e-4a36-9b95-4cdec77e89e1",
+      "type": "income",
+      "amount": 5000,
+      "category": "Еда",
+      "date": "2025-12-10T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:40:03.636Z"
+    },
+    {
+      "id": "a23c5c9d-73bd-43ae-a785-2d8e9b0efa76",
+      "type": "expense",
+      "amount": 2000,
+      "category": "Еда",
+      "date": "2025-12-09T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:43:03.887Z"
+    },
+    {
+      "id": "706fea1d-f39d-4ffe-9f2d-918cef31a85c",
+      "type": "income",
+      "amount": 3600,
+      "category": "Работа",
+      "date": "2025-12-05T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:39:49.951Z"
+    },
+    {
+      "id": "5f0d3a25-a9d1-458e-9957-272c1b0b735b",
+      "type": "income",
+      "amount": 500,
+      "category": "Работа",
+      "date": "2025-12-05T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:39:39.236Z"
+    },
+    {
+      "id": "08b6bfe0-81d0-4299-812e-b28b7a319371",
+      "type": "expense",
+      "amount": 145,
+      "category": "Еда",
+      "date": "2025-12-05T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:35:28.853Z"
+    },
+    {
+      "id": "99379e6e-da70-4dc9-87d4-ee1f8e6cb835",
+      "type": "expense",
+      "amount": 86,
+      "category": "Транспорт",
+      "date": "2025-12-05T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:35:21.869Z"
+    },
+    {
+      "id": "cdaa4c2c-9dc1-4a23-bc28-50f5983f87cc",
+      "type": "expense",
+      "amount": 100,
+      "category": "Другое",
+      "date": "2025-12-04T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:34:51.989Z"
+    },
+    {
+      "id": "4e9387f5-e68a-4ff3-88ab-59ff89e1a9f1",
+      "type": "expense",
+      "amount": 252,
+      "category": "Еда",
+      "date": "2025-12-03T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:34:35.271Z"
+    },
+    {
+      "id": "fcb2bac6-3f8e-4e96-9de7-db2ef0304c5b",
+      "type": "expense",
+      "amount": 330,
+      "category": "Здоровье",
+      "date": "2025-12-02T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:34:18.785Z"
+    },
+    {
+      "id": "05203d83-4dc9-4403-99eb-84e521917f5b",
+      "type": "expense",
+      "amount": 554,
+      "category": "Еда",
+      "date": "2025-12-02T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:34:05.503Z"
+    },
+    {
+      "id": "7fe0230e-cf86-42aa-9795-6b8dd23e8cb3",
+      "type": "expense",
+      "amount": 370,
+      "category": "Покупки",
+      "date": "2025-12-02T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:33:53.536Z"
+    },
+    {
+      "id": "7ca4914a-e221-4abe-8469-9fed9783054d",
+      "type": "expense",
+      "amount": 43,
+      "category": "Транспорт",
+      "date": "2025-12-02T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:33:43.737Z"
+    },
+    {
+      "id": "dbf0c5e8-7962-490c-942a-e4196f2e5485",
+      "type": "expense",
+      "amount": 190,
+      "category": "Еда",
+      "date": "2025-12-02T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:33:33.553Z"
+    },
+    {
+      "id": "f2464775-7490-40bd-942f-b73274546425",
+      "type": "expense",
+      "amount": 249,
+      "category": "Еда",
+      "date": "2025-12-02T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:33:18.870Z"
+    },
+    {
+      "id": "0e26a127-7597-4a23-8fc9-29b215a7df97",
+      "type": "expense",
+      "amount": 142,
+      "category": "Покупки",
+      "date": "2025-12-02T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:33:08.954Z"
+    },
+    {
+      "id": "50c96fae-6dce-4bf1-b93d-89fe19c21950",
+      "type": "income",
+      "amount": 4100,
+      "category": "Работа",
+      "date": "2025-12-01T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:39:23.254Z"
+    },
+    {
+      "id": "12d3d6d6-301e-433c-b0fb-5ef4e86fa429",
+      "type": "expense",
+      "amount": 43,
+      "category": "Транспорт",
+      "date": "2025-12-01T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:32:52.669Z"
+    },
+    {
+      "id": "c390eb07-7059-42ab-94b0-f37dc5a6fcdb",
+      "type": "expense",
+      "amount": 176,
+      "category": "Еда",
+      "date": "2025-12-01T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:32:42.837Z"
+    },
+    {
+      "id": "69cfe750-eba6-418f-a008-7d007a73023e",
+      "type": "expense",
+      "amount": 43,
+      "category": "Транспорт",
+      "date": "2025-12-01T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:32:36.854Z"
+    },
+    {
+      "id": "9a5a1b75-6783-4539-8398-4b8f5f5dbe2d",
+      "type": "expense",
+      "amount": 36,
+      "category": "Другое",
+      "date": "2025-12-01T12:00:00.000Z",
+      "createdAt": "2026-04-03T19:32:19.410Z"
+    }
+  ],
+  "customCategories": [
+    "Работа",
+    "Такси",
+    "Wildberries",
+    "Потерял"
+  ],
+  "profile": {
+    "currency": "RUB",
+    "syncServerUrl": "http://localhost:3000",
+    "autoSyncOnLogin": false
+  },
+  "updatedAt": "2026-04-03T20:44:44.250Z"
+}
